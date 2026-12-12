@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Temporary downloads
+backend/tmp_downloads/
+tmp_downloads/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+dist/
+.vite/
+npm-debug.log*
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
